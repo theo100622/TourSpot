@@ -47,15 +47,15 @@
     <section class="stats-section container">
       <div class="stats-grid">
         <div class="stat-card">
-          <span class="stat-value">6</span>
+          <span id="total-spots-count" class="stat-value">0</span>
           <span>Total spots</span>
         </div>
         <div class="stat-card">
-          <span class="stat-value">4</span>
+          <span id="total-categories-count" class="stat-value">0</span>
           <span>Categories</span>
         </div>
         <div class="stat-card">
-          <span class="stat-value">5</span>
+          <span id="total-barangays-count" class="stat-value">0</span>
           <span>Barangays</span>
         </div>
         <div class="stat-card stat-card-highlight">
@@ -87,12 +87,12 @@
       <div class="contact-border">
         <div class="contact-person-grid">
           <article class="contact-person-card">
-            <img src="BeaOlayvar.jpg" alt="Bea Olayvar" class="contact-avatar" />
+            <img src="BeaOlayvar.jpg" alt="Bea Lorin S. Olayvar" class="contact-avatar" />
             <div class="contact-person-details">
-              <h3>Bea Olayvar</h3>
+              <h3>Bea Lorin S. Olayvar</h3>
               <p><strong>Email:</strong> <a href="mailto:olayvarbealorin@gmail.com">olayvarbealorin@gmail.com</a></p>
               <p><strong>Phone:</strong> <a href="tel:+639940745505">0994 074 5505</a></p>
-              <p><strong>Facebook:</strong> <a href="https://www.facebook.com/Bea.Olayvar" target="_blank" rel="noreferrer">Bea Olayvar</a></p>
+              <p><strong>Facebook:</strong> <a href="https://www.facebook.com/Bea.Olayvar" target="_blank" rel="noreferrer">Bea Lorin S. Olayvar</a></p>
             </div>
           </article>
 
@@ -105,6 +105,25 @@
               <p><strong>Facebook:</strong> <a href="https://www.facebook.com/Cherry.Mae.Matondo" target="_blank" rel="noreferrer">Cherry Mae Matondo</a></p>
             </div>
           </article>
+        </div>
+
+        <div class="contact-form-card">
+          <form class="contact-form">
+            <label>
+              Name
+              <input type="text" name="name" placeholder="Your name" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" placeholder="Your email" required />
+            </label>
+            <label>
+              Message
+              <textarea name="message" placeholder="Your message" required></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <div class="form-feedback" aria-live="polite"></div>
+          </form>
         </div>
       </div>
     </section>

@@ -24,6 +24,14 @@
     "image": "Sophia_Beach.png"
   },
   {
+    "title": "Caimito Beach Hotel",
+    "category": "Beach",
+    "tagline": "Coastal comfort and charm in Maasin",
+    "summary": "Situated along the coast of Maasin, Caimito Beach Hotel offers comfortable accommodations, scenic ocean views, and direct beach access, ideal for a relaxing getaway by the sea.",
+    "location": "Brgy. Pasay, Maasin City",
+    "image": "Caimito_Beach_Hotel.png"
+  },
+  {
     "title": "Mama Mary Shrine",
     "category": "Religious",
     "tagline": "Our Lady of Assumption",
@@ -32,12 +40,52 @@
     "image": "Mama_Mary_Shrine.png"
   },
   {
+    "title": "St. Francis Javier Chapel",
+    "category": "Religious",
+    "tagline": "Where faith and peace meet",
+    "summary": "St. Javier Chapel is a humble place of worship in Maasin. It serves as a quiet spot for prayer and local faith gatherings.",
+    "location": "Brgy. Hanginan, Maasin City",
+    "image": "St_Francis_Javier_Chapel.png"
+  },
+  {
     "title": "Maasin City Plaza",
     "category": "Heritage",
     "tagline": "The city's gathering place",
     "summary": "A leafy public square framed by historic buildings and monuments, where evening strolls, fiestas and local life all come together in the center of town.",
     "location": "Brgy. Tunga-tunga, Maasin City",
-    "image": "Maasin_Plaza.png"
+    "image": "Maasin_City_Plaza.png"
+  },
+  {
+    "title": "Abiera Museum of Art",
+    "category": "Heritage",
+    "tagline": "Where Maasin’s art and heritage come alive",
+    "summary": "Abiera Museum of Art showcases a rich collection of local artworks and creative pieces, celebrating the region’s culture, talent, and artistic heritage.",
+    "location": "Brgy. Tunga-tunga, Maasin City",
+    "image": "Abiera_Museum_of_Art.png"
+  },
+  {
+    "title": "Sagpon Falls",
+    "category": "Nature",
+    "tagline": "Nature’s calm beauty in Maasin",
+    "summary": "Nestled in Maasin, Southern Leyte, Sapon Falls features clear waters cascading down rocks into a cool pool, offering a refreshing escape amid lush greenery.",
+    "location": "Brgy. Ibarra, Maasin City",
+    "image": "Sagpon_Falls.png"
+  },
+  {
+    "title": "Robertos Fam",
+    "category": "Nature",
+    "tagline": "Green serenity in the heart of Maasin City",
+    "summary": "Roberto Farm is a peaceful rural retreat featuring lush gardens, thriving crops, and open green spaces, perfect for relaxation and enjoying fresh countryside air.",
+    "location": "Brgy. Batuan, Maasin City",
+    "image": "Robertos_Farm.png"
+  },
+  {
+    "title": "Danao Forest Park",
+    "category": "Nature",
+    "tagline": "Nature’s green escape in Maasin",
+    "summary": "Danao Forest Park is a lush green sanctuary filled with tall trees, scenic trails, and fresh air, perfect for nature walks, picnics, and peaceful relaxation.",
+    "location": "Brgy. Basak, Maasin City",
+    "image": "Danao_Forest_Park.png"
   },
   {
     "title": "Guinsohotan Falls",

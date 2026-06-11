@@ -353,6 +353,13 @@ button, a {
   display: block;
 }
 
+.spot-card-body {
+  padding: 1.6rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
 .spot-badge {
   position: absolute;
   top: 1rem;

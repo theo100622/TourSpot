@@ -47,6 +47,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     const response = await fetch('data/spots.json');
     if (!response.ok) throw new Error('Failed to load spots data.');
     const spots = await response.json();
+    updateStats(spots);
     renderFilters(spots);
     renderSpots(spots);
   } catch (error) {
@@ -93,6 +94,24 @@ document.addEventListener('DOMContentLoaded', async () => {
         renderSpots(spots, button.dataset.category);
       });
     });
+  }
+
+  function updateStats(spots) {
+    const totalSpots = spots.length;
+    const categories = new Set(spots.map((spot) => spot.category));
+    const barangays = new Set(
+      spots
+        .map((spot) => spot.location?.split(',')[0]?.trim())
+        .filter(Boolean)
+    );
+
+    const totalSpotsCount = document.getElementById('total-spots-count');
+    const totalCategoriesCount = document.getElementById('total-categories-count');
+    const totalBarangaysCount = document.getElementById('total-barangays-count');
+
+    if (totalSpotsCount) totalSpotsCount.textContent = String(totalSpots);
+    if (totalCategoriesCount) totalCategoriesCount.textContent = String(categories.size);
+    if (totalBarangaysCount) totalBarangaysCount.textContent = String(barangays.size);
   }
 
   function renderSpots(spots, category = 'All') {
