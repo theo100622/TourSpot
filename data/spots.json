@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Monte Cueva Shrine",
+    "category": "Religious",
+    "tagline": "A cave shrine carved into the hills",
+    "summary": "A hillside grotto dedicated to Our Lady of Lourdes, set inside a natural cave above the city. Pilgrims climb the stone steps for quiet prayer and a sweeping view of Maasin below.",
+    "location": "Brgy. Rizal, Maasin City",
+    "image": "Monte_Cueva.png"
+  },
+  {
+    "title": "Cathedral of the Assumption",
+    "category": "Heritage",
+    "tagline": "The historic heart of the diocese",
+    "summary": "One of the oldest churches in Southern Leyte, the Cathedral of Our Lady of the Assumption anchors the old town with its Spanish-colonial facade and centuries of local faith.",
+    "location": "Brgy. Tunga-tunga, Maasin City",
+    "image": "Cathedral.png"
+  },
+  {
+    "title": "Sophia Beach Resort",
+    "category": "Beach",
+    "tagline": "Relaxing seaside escape",
+    "summary": "Sophia Beach Resort in Maasin City is a calm seaside escape with scenic views and relaxing waters. It’s a quiet spot ideal for family outings and peaceful beach relaxation.",
+    "location": "Brgy. Bilibol, Maasin City",
+    "image": "Sophia_Beach.png"
+  },
+  {
+    "title": "Mama Mary Shrine",
+    "category": "Religious",
+    "tagline": "Our Lady of Assumption",
+    "summary": "The Mama Mary Shrine in Maasin is a popular pilgrimage site featuring a towering statue of the Virgin Mary. It offers a peaceful atmosphere and beautiful views of the city and sea.",
+    "location": "Brgy. Mantahan, Maasin City",
+    "image": "Mama_Mary_Shrine.png"
+  },
+  {
+    "title": "Maasin City Plaza",
+    "category": "Heritage",
+    "tagline": "The city's gathering place",
+    "summary": "A leafy public square framed by historic buildings and monuments, where evening strolls, fiestas and local life all come together in the center of town.",
+    "location": "Brgy. Tunga-tunga, Maasin City",
+    "image": "Maasin_Plaza.png"
+  },
+  {
+    "title": "Guinsohotan Falls",
+    "category": "Nature",
+    "tagline": "The Au Naturale",
+    "summary": "Spring-fed pools of strikingly clear, cool water shaded by tropical trees — a beloved local spot for an easy, refreshing dip any day of the year.",
+    "location": "Brgy. Cagnituan, Maasin City",
+    "image": "Guinsohotan_Falls.png"
+  }
+]
